@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-[#fcfcfc] text-black antialiased;
+}
+
+@layer components {
+  .neo-card {
+    @apply border-2 border-black bg-white shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] transition-all;
+  }
+  .neo-btn {
+    @apply border-2 border-black bg-black text-white px-6 py-2 uppercase text-[10px] font-black tracking-widest hover:bg-white hover:text-black transition-all active:translate-x-[2px] active:translate-y-[2px] active:shadow-none;
+  }
+  .neo-input {
+    @apply border-2 border-black p-3 text-sm focus:bg-neutral-50 outline-none w-full font-medium placeholder:text-neutral-400;
+  }
+}
